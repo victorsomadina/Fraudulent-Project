@@ -5,6 +5,8 @@ import pandas as pd
 import http
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # 1: Load model and preprocessor: utilize in data transformation and making prediction
 # 2: Instantiate our fastapi app
 # 3 validate our incoming/input data
